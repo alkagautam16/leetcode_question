@@ -105,6 +105,7 @@
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/alkagautam16/leetcode_question/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1816-truncate-sentence](https://github.com/alkagautam16/leetcode_question/tree/master/1816-truncate-sentence) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/alkagautam16/leetcode_question/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/alkagautam16/leetcode_question/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Sliding Window
 |  |
 | ------- |
